@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20T07:58:53Z",
+ "updated": "2026-11-23T08:30:54Z",
  "sources": {
   "openalex": {
    "ok": true,
@@ -272,6 +272,20 @@
     },
     {
      "year": 2024,
+     "title": "Hybrid Project-Based Learning Model on Metaverse to Enhance Collaboration",
+     "venue": "International Education Studies",
+     "doi": "10.5539/ies.v17n6p65",
+     "url": "https://doi.org/10.5539/ies.v17n6p65",
+     "cited": 9,
+     "type": "article",
+     "kind": "journal",
+     "authors": "Cheerapakorn, P., Hinon, K., & Wannapiroon, P.",
+     "role": "co",
+     "ieee": false,
+     "broken_title": false
+    },
+    {
+     "year": 2024,
      "title": "Competency-Based Online Teaching Supervision Process for Technical and Vocational Preservice Teachers",
      "venue": "TEM Journal",
      "doi": "10.18421/tem132-17",
@@ -281,20 +295,6 @@
      "kind": "journal",
      "authors": "Hinon, K., Nilsook, P., & Loetchantharangkun, W.",
      "role": "first",
-     "ieee": false,
-     "broken_title": false
-    },
-    {
-     "year": 2024,
-     "title": "Hybrid Project-Based Learning Model on Metaverse to Enhance Collaboration",
-     "venue": "International Education Studies",
-     "doi": "10.5539/ies.v17n6p65",
-     "url": "https://doi.org/10.5539/ies.v17n6p65",
-     "cited": 8,
-     "type": "article",
-     "kind": "journal",
-     "authors": "Cheerapakorn, P., Hinon, K., & Wannapiroon, P.",
-     "role": "co",
      "ieee": false,
      "broken_title": false
     },
@@ -430,7 +430,7 @@
      "venue": "Advances in intelligent systems and computing",
      "doi": "10.1007/978-3-030-40271-6_23",
      "url": "https://doi.org/10.1007/978-3-030-40271-6_23",
-     "cited": 6,
+     "cited": 7,
      "type": "conference-paper",
      "kind": "conference",
      "authors": "Hinon, K., Nilsook, P., & Wannapiroon, P.",
