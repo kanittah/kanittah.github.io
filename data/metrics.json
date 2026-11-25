@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-23T08:30:54Z",
+ "updated": "2026-11-25T09:28:23Z",
  "sources": {
   "openalex": {
    "ok": true,
    "url": "https://openalex.org/authors/A5066140152",
    "works_count": 30,
-   "citations": 49,
+   "citations": 51,
    "h_index": 5,
    "i10_index": 0,
    "by_year": [
@@ -22,7 +22,7 @@
     {
      "year": 2022,
      "works": 1,
-     "citations": 2
+     "citations": 3
     },
     {
      "year": 2023,
@@ -37,7 +37,7 @@
     {
      "year": 2025,
      "works": 10,
-     "citations": 18
+     "citations": 19
     },
     {
      "year": 2026,
