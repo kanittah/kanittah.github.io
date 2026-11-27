@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-26T09:06:09Z",
+ "updated": "2026-11-27T09:22:15Z",
  "sources": {
   "openalex": {
    "ok": true,
    "url": "https://openalex.org/authors/A5066140152",
    "works_count": 30,
-   "citations": 50,
+   "citations": 51,
    "h_index": 5,
    "i10_index": 0,
    "by_year": [
@@ -37,7 +37,7 @@
     {
      "year": 2025,
      "works": 10,
-     "citations": 18
+     "citations": 19
     },
     {
      "year": 2026,
@@ -132,20 +132,6 @@
     },
     {
      "year": 2025,
-     "title": "Artificial intelligence competencies of vocational teachers using for the design of learning activities",
-     "venue": "International Journal of Evaluation and Research in Education (IJERE)",
-     "doi": "10.11591/ijere.v14i4.32334",
-     "url": "https://doi.org/10.11591/ijere.v14i4.32334",
-     "cited": 3,
-     "type": "article",
-     "kind": "journal",
-     "authors": "Rattanakha, R., Hinon, K., Wannapiroon, P., Wannapiroon, N., Jitsupa, J., & Sookpreedee, N.",
-     "role": "corresponding",
-     "ieee": false,
-     "broken_title": false
-    },
-    {
-     "year": 2025,
      "title": "The Leaders of Digital Education Transformation",
      "venue": "International Education Studies",
      "doi": "10.5539/ies.v18n3p10",
@@ -155,6 +141,20 @@
      "kind": "journal",
      "authors": "Hinon, K., Satitpong, P., Tongpasuk, G., & Kaewngam, A.",
      "role": "first",
+     "ieee": false,
+     "broken_title": false
+    },
+    {
+     "year": 2025,
+     "title": "Artificial intelligence competencies of vocational teachers using for the design of learning activities",
+     "venue": "International Journal of Evaluation and Research in Education (IJERE)",
+     "doi": "10.11591/ijere.v14i4.32334",
+     "url": "https://doi.org/10.11591/ijere.v14i4.32334",
+     "cited": 3,
+     "type": "article",
+     "kind": "journal",
+     "authors": "Rattanakha, R., Hinon, K., Wannapiroon, P., Wannapiroon, N., Jitsupa, J., & Sookpreedee, N.",
+     "role": "corresponding",
      "ieee": false,
      "broken_title": false
     },
@@ -272,6 +272,20 @@
     },
     {
      "year": 2024,
+     "title": "Hybrid Project-Based Learning Model on Metaverse to Enhance Collaboration",
+     "venue": "International Education Studies",
+     "doi": "10.5539/ies.v17n6p65",
+     "url": "https://doi.org/10.5539/ies.v17n6p65",
+     "cited": 9,
+     "type": "article",
+     "kind": "journal",
+     "authors": "Cheerapakorn, P., Hinon, K., & Wannapiroon, P.",
+     "role": "co",
+     "ieee": false,
+     "broken_title": false
+    },
+    {
+     "year": 2024,
      "title": "Competency-Based Online Teaching Supervision Process for Technical and Vocational Preservice Teachers",
      "venue": "TEM Journal",
      "doi": "10.18421/tem132-17",
@@ -281,20 +295,6 @@
      "kind": "journal",
      "authors": "Hinon, K., Nilsook, P., & Loetchantharangkun, W.",
      "role": "first",
-     "ieee": false,
-     "broken_title": false
-    },
-    {
-     "year": 2024,
-     "title": "Hybrid Project-Based Learning Model on Metaverse to Enhance Collaboration",
-     "venue": "International Education Studies",
-     "doi": "10.5539/ies.v17n6p65",
-     "url": "https://doi.org/10.5539/ies.v17n6p65",
-     "cited": 8,
-     "type": "article",
-     "kind": "journal",
-     "authors": "Cheerapakorn, P., Hinon, K., & Wannapiroon, P.",
-     "role": "co",
      "ieee": false,
      "broken_title": false
     },
