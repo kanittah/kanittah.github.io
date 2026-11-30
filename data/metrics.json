@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-27T09:22:15Z",
+ "updated": "2026-11-30T09:21:48Z",
  "sources": {
   "openalex": {
    "ok": true,
    "url": "https://openalex.org/authors/A5066140152",
    "works_count": 30,
-   "citations": 51,
+   "citations": 52,
    "h_index": 5,
    "i10_index": 0,
    "by_year": [
@@ -42,7 +42,7 @@
     {
      "year": 2026,
      "works": 6,
-     "citations": 19
+     "citations": 20
     }
    ],
    "works": [
@@ -304,7 +304,7 @@
      "venue": "Journal of Technical Education and Training",
      "doi": "10.30880/jtet.2024.16.01.005",
      "url": "https://doi.org/10.30880/jtet.2024.16.01.005",
-     "cited": 6,
+     "cited": 7,
      "type": "article",
      "kind": "journal",
      "authors": "Jitsupa, J., Skunhom, V., Nilsook, P., Hinon, K., Sangboonraung, W., Daungtod, S., Phumee, W., Promsron, K., & Commission,Bangkok, O.o.t.B.E.",
