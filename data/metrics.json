@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-01T16:56:25Z",
+ "updated": "2026-12-07T09:20:27Z",
  "sources": {
   "openalex": {
    "ok": true,
    "url": "https://openalex.org/authors/A5066140152",
    "works_count": 30,
-   "citations": 54,
+   "citations": 55,
    "h_index": 5,
-   "i10_index": 0,
+   "i10_index": 1,
    "by_year": [
     {
      "year": 2020,
@@ -37,7 +37,7 @@
     {
      "year": 2025,
      "works": 10,
-     "citations": 19
+     "citations": 20
     },
     {
      "year": 2026,
@@ -276,7 +276,7 @@
      "venue": "International Education Studies",
      "doi": "10.5539/ies.v17n6p65",
      "url": "https://doi.org/10.5539/ies.v17n6p65",
-     "cited": 9,
+     "cited": 10,
      "type": "article",
      "kind": "journal",
      "authors": "Cheerapakorn, P., Hinon, K., & Wannapiroon, P.",
