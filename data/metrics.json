@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:16:48Z",
+ "updated": "2026-12-13T14:03:54Z",
  "sources": {
   "openalex": {
    "ok": true,
@@ -126,7 +126,7 @@
      "type": "article",
      "kind": "journal",
      "authors": "Sooksood, S., & Hinon, K.",
-     "role": "co",
+     "role": "corresponding",
      "ieee": false,
      "broken_title": false
     },
@@ -238,7 +238,7 @@
      "type": "conference-paper",
      "kind": "conference",
      "authors": "Satitpong, P., Hinon, K., & Promsuraphat, J.",
-     "role": "co",
+     "role": "corresponding",
      "ieee": false,
      "broken_title": false
     },
