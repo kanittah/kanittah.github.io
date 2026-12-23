@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T07:15:09Z",
+ "updated": "2026-12-23T06:49:47Z",
  "sources": {
   "openalex": {
    "ok": true,
    "url": "https://openalex.org/authors/A5066140152",
    "works_count": 30,
-   "citations": 58,
+   "citations": 59,
    "h_index": 5,
    "i10_index": 1,
    "by_year": [
@@ -42,10 +42,24 @@
     {
      "year": 2026,
      "works": 6,
-     "citations": 25
+     "citations": 26
     }
    ],
    "works": [
+    {
+     "year": 2026,
+     "title": "Intelligent Game-Based Situated Learning in Immersive Virtual Environment to Enhance Digital Safety Skills",
+     "venue": "Higher Education Studies",
+     "doi": "10.5539/hes.v16n1p371",
+     "url": "https://doi.org/10.5539/hes.v16n1p371",
+     "cited": 1,
+     "type": "article",
+     "kind": "journal",
+     "authors": "Weerasiri, N., Hinon, K., & Wannapiroon, P.",
+     "role": "co",
+     "ieee": false,
+     "broken_title": false
+    },
     {
      "year": 2026,
      "title": "Research-Based Learning Integration with Artificial Intelligence Research Assistants to Enhance Research Competencies",
@@ -56,20 +70,6 @@
      "type": "article",
      "kind": "journal",
      "authors": "Pasmsla, R., Hinon, K., & Wannapiroon, P.",
-     "role": "co",
-     "ieee": false,
-     "broken_title": false
-    },
-    {
-     "year": 2026,
-     "title": "Intelligent Game-Based Situated Learning in Immersive Virtual Environment to Enhance Digital Safety Skills",
-     "venue": "Higher Education Studies",
-     "doi": "10.5539/hes.v16n1p371",
-     "url": "https://doi.org/10.5539/hes.v16n1p371",
-     "cited": 0,
-     "type": "article",
-     "kind": "journal",
-     "authors": "Weerasiri, N., Hinon, K., & Wannapiroon, P.",
      "role": "co",
      "ieee": false,
      "broken_title": false
