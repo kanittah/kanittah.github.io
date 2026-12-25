@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:49:47Z",
+ "updated": "2026-12-25T07:18:42Z",
  "sources": {
   "openalex": {
    "ok": true,
@@ -189,7 +189,7 @@
     {
      "year": 2025,
      "title": "Competency-Based Blended Learning with the MIAP Process to Enhance Computer Skills",
-     "venue": "Lecture notes in educational technology",
+     "venue": "Lecture Notes in Educational Technology",
      "doi": "10.1007/978-981-96-8931-6_28",
      "url": "https://doi.org/10.1007/978-981-96-8931-6_28",
      "cited": 0,
@@ -329,7 +329,7 @@
     {
      "year": 2024,
      "title": "The Use of Digital Learning Tools by Pre-service Engineering Teacher",
-     "venue": "Lecture notes in educational technology",
+     "venue": "Lecture Notes in Educational Technology",
      "doi": "10.1007/978-981-97-3883-0_9",
      "url": "https://doi.org/10.1007/978-981-97-3883-0_9",
      "cited": 0,
@@ -427,7 +427,7 @@
     {
      "year": 2020,
      "title": "Development of Lesson Plans for Practicing Electrical Installation Professional Experience with Competency-Based Training System in Building Electricians",
-     "venue": "Advances in intelligent systems and computing",
+     "venue": "Advances in Intelligent Systems and Computing",
      "doi": "10.1007/978-3-030-40271-6_23",
      "url": "https://doi.org/10.1007/978-3-030-40271-6_23",
      "cited": 7,
@@ -441,7 +441,7 @@
     {
      "year": 2020,
      "title": "Augmented Reality Imagineering Model for Learning Management with Cloud Learning Environment to Encourage the Innovative Skills of Undergraduates",
-     "venue": "Advances in intelligent systems and computing",
+     "venue": "Advances in Intelligent Systems and Computing",
      "doi": "10.1007/978-3-030-40271-6_33",
      "url": "https://doi.org/10.1007/978-3-030-40271-6_33",
      "cited": 2,
@@ -455,7 +455,7 @@
     {
      "year": 2020,
      "title": "The Development of C&A Technique for Learning Management to Enhance Instructional Media Creation Skills in a Cloud-Based Learning Environment for Undergraduate Students",
-     "venue": "Advances in intelligent systems and computing",
+     "venue": "Advances in Intelligent Systems and Computing",
      "doi": "10.1007/978-3-030-40274-7_29",
      "url": "https://doi.org/10.1007/978-3-030-40274-7_29",
      "cited": 1,
