@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T07:49:34Z",
+ "updated": "2027-01-02T07:26:16Z",
  "sources": {
   "openalex": {
    "ok": true,
    "url": "https://openalex.org/authors/A5066140152",
    "works_count": 30,
-   "citations": 59,
+   "citations": 60,
    "h_index": 5,
    "i10_index": 1,
    "by_year": [
@@ -42,7 +42,7 @@
     {
      "year": 2026,
      "works": 6,
-     "citations": 26
+     "citations": 27
     }
    ],
    "works": [
@@ -136,7 +136,7 @@
      "venue": "International Education Studies",
      "doi": "10.5539/ies.v18n3p10",
      "url": "https://doi.org/10.5539/ies.v18n3p10",
-     "cited": 4,
+     "cited": 5,
      "type": "article",
      "kind": "journal",
      "authors": "Hinon, K., Satitpong, P., Tongpasuk, G., & Kaewngam, A.",
